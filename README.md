@@ -1,6 +1,6 @@
 # BooMO Privacy Policy
 
-Last updated: November 24, 2026
+Last updated: December 2, 2026
 
 BooMO is an extension for Google Chrome and Microsoft Edge for organizing, finding, and decluttering bookmarks. This policy explains how BooMO handles data. An English version and a Simplified Chinese version are provided below.
 
@@ -25,6 +25,8 @@ Bookmarks remain managed by your browser. Extension settings and supported state
 Requests for public page HTML omit site credentials. Websites and image hosts contacted for previews can receive the requested URL, your IP address, and ordinary request information. Redirects and image requests follow the browser's network rules. These sites' own privacy policies apply; BooMO cannot control their server logs. Network requests are limited to providing the bookmark-related features described above, not sending a complete bookmark collection to the developer.
 
 ### Retention and your choices
+
+The current Daily Review batch and its progress are stored on this device. Review dates and bookmark IDs from the most recent seven days can sync through your browser. Older records are stored only on this device and retain only the latest older review date for each bookmark. BooMO uses these records to prioritize bookmarks you have not reviewed and reduce repeats.
 
 Preferences and collection state are retained in browser storage while needed for the extension's features. Review records and bounded temporary preview/check caches are used for the relevant workflows, rather than kept as a developer-side history of your activity.
 
@@ -54,7 +56,7 @@ For privacy questions, use the [BooMO privacy repository's issue tracker](https:
 
 ## 简体中文
 
-最后更新：2026 年 11 月 24 日
+最后更新：2026 年 12 月 2 日
 
 ### BooMO 使用哪些数据
 
@@ -75,6 +77,8 @@ BooMO 没有接收你的书签、整理记录、书签备注、偏好设置或�
 公开网页 HTML 请求不携带网站登录凭证。提供网页或预览图的网站、图片托管服务可能收到请求网址、IP 地址及常规请求信息；重定向和图片请求遵循浏览器的网络规则。这些服务适用其自身隐私政策，BooMO 无法控制它们的服务器日志。上述网络请求仅用于书签相关功能，不会把完整书签集合发送给开发者。
 
 ### 保留时间与用户控制
+
+每日精简的当日批次和进度保存在当前设备。最近 7 天的整理日期和书签标识可通过浏览器同步。更早的记录仅保存在当前设备，每条书签只保留7 天前最近一次整理的日期，用于优先展示尚未整理的书签，并减少重复出现。
 
 偏好设置和收藏状态在扩展功能需要期间保存在浏览器存储中。整理记录以及容量受限的临时预览和检测缓存用于相应功能，并非开发者侧长期保存的用户活动记录。
 
